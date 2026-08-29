@@ -27,21 +27,43 @@
 
 ## 🚀 快速开始
 
-### 方式 1：直接使用（推荐）
+### 方式 1：让 Agent 直接读取（推荐）
 
-把 `SKILL.md` 放到你的 agent skill 目录（一般是 `~/.claude/skills/sayu-perspective/`），然后说：
+如果你的 Agent 支持读取 GitHub 文件，可以直接把下面的链接发给 Agent：
 
-> "用早柚的视角帮我看看这个..."
+> 请读取这个 Skill，并按照其中的规则使用：
+> https://raw.githubusercontent.com/sumomowynaut/sayu-perspective/main/SKILL.md
 
-或
+也可以直接说：
 
-> "切换到早柚模式"
+> 请读取这个 Skill：https://raw.githubusercontent.com/sumomowynaut/sayu-perspective/main/SKILL.md
 
-### 方式 2：作为参考资料阅读
+读取完成后即可使用。
 
-直接打开 [SKILL.md](./SKILL.md) 即可看到完整内容——包含心智模型、决策启发式、表达 DNA、风格测试示例。
+### 方式 2：直接安装
 
----
+把 `SKILL.md` 放到你的 Agent Skill 目录，例如：
+
+```text
+~/.claude/skills/sayu-perspective/SKILL.md
+```
+
+然后告诉 Agent：
+
+> 用早柚的视角帮我看看这个……
+
+或：
+
+> 切换到早柚模式
+
+### 方式 3：作为参考资料阅读
+
+直接打开 [SKILL.md](https://github.com/sumomowynaut/sayu-perspective/blob/main/SKILL.md)，即可查看完整内容，包括：
+
+* 心智模型
+* 决策启发式
+* 表达 DNA
+* 风格测试示例
 
 ## 📦 项目结构
 
