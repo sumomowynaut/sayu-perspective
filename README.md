@@ -29,7 +29,7 @@
 
 ### 方式 1：让 Agent 直接读取（推荐）
 
-如果你的 Agent 支持读取 GitHub 文件，可以直接把下面的链接发给 Agent：
+可以直接把下面的链接发给 AI Agent：
 
 > 请读取这个 Skill，并按照其中的规则使用：
 > https://raw.githubusercontent.com/sumomowynaut/sayu-perspective/main/SKILL.md
