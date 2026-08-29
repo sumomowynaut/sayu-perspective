@@ -167,3 +167,10 @@ sayu-perspective/
 MIT License — 详见 [LICENSE](./LICENSE)
 
 如果米哈游认为本项目有任何侵权问题，请通过 Issues 联系我，我会第一时间处理。
+
+## 🎬 视频介绍
+
+想了解这个 Skill 的实际使用效果，可以看看 B 站视频：
+
+👉 [早柚视角 Skill 实际演示](https://www.bilibili.com/video/BV11hGK6bEfU/)
+
