@@ -11,6 +11,23 @@
 
 ---
 
+## ℹ️ 独立性说明
+
+GitHub 上存在同名 Skill：[`DGP-Studio/Genshin.Skill`](https://github.com/DGP-Studio/Genshin.Skill) 仓库下的 `sayu-perspective`。
+
+**两者是基于同一工具各自独立完成的蒸馏作品，不存在派生或复制关系。**
+
+| | 说明 |
+|---|---|
+| **为何同名** | 两者均使用 [nuwa-skill（女娲造人）](https://github.com/alchaincyf/nuwa-skill) 蒸馏，该工具的命名规范即为 `<角色名>-perspective`，因此不同开发者蒸馏同一角色必然产生同名。 |
+| **为何结构相似** | 同源工具生成，章节框架天然接近；但两份 Skill 的角色理解存在实质差异（见下）。 |
+| **本项目创作时间** | **2026-07-29** 独立完成，`references/research/` 保留 6 个维度的完整调研过程稿，创作过程可逐条追溯。 |
+| **主要差异** | 本作采用「拙 / 我」**双轨自称**（对应日文原版「拙者 せっしゃ」），并含「逃跑美学 / 忍术艺术化」「驼鸟式战斗哲学」等独立提炼的模型，以及防「通用 AI 味」风格测试。 |
+
+> 两份 Skill 各有侧重，可对照阅读。
+
+---
+
 ## 🎯 这是什么
 
 一个**角色对话 Skill**，让 AI 能够：
@@ -74,7 +91,7 @@ sayu-perspective/
 ├── README.md                     ← 你正在看的
 ├── CHANGELOG.md                  ← 更新日志
 ├── .gitignore
-└── references/                   ← 调研原始素材
+└── references/                   ← 调研原始素材（独立蒸馏的过程证据）
     ├── research/                 ← 6 个维度的深度调研
     │   ├── 00-调研摘要与蒸馏指引.md
     │   ├── 01-writings.md        ← 官方PV/角色故事/考据
@@ -173,4 +190,3 @@ MIT License — 详见 [LICENSE](./LICENSE)
 想了解这个 Skill 的实际使用效果，可以看看 B 站视频：
 
 👉 [早柚视角 Skill 实际演示](https://www.bilibili.com/video/BV11hGK6bEfU/)
-
