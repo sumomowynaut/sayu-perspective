@@ -1,8 +1,8 @@
-# 早柚角色对话  Skill · sayu-perspective
+# 早柚角色对话 Skill · sayu-perspective
 
-> 呼——如果没什么事的话，拙先去睡觉了。
+> 呼——如果没有什么事情的话，我先去睡觉了。
 
-**《原神》早柚** 的思维框架与表达方式蒸馏。基于官方 PV、5 个角色故事、95+ 条全语音台词、6 个邀约任务结局和米游社 / B 站深度考据，提炼 5 个核心心智模型、8 条决策启发式、完整表达 DNA 和内在张力。
+**《原神》早柚** 的角色扮演与思维框架蒸馏（v2）。基于 **78 条官方中文语音**、**206 条活动/任务剧情台词**、角色故事 1–5、神之眼故事、邀约「呜呼流·生长之术」6 个结局与壶中对话，提炼 6 个心智模型、7 条决策启发式，以及一套从语料统计出来的表达 DNA。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![原神](https://img.shields.io/badge/Game-原神-blueviolet)](https://ys.mihoyo.com/)
@@ -11,29 +11,41 @@
 
 ---
 
+## 🆕 v2 修正了什么
+
+| 问题 | v1 | v2 |
+|---|---|---|
+| **自称** | 中文对话大量使用「拙」 | **中文版自称「我」**；「拙」出现 0 次，明确禁用 |
+| **语料量** | 约 60 条语音 + 邀约关键词 | **78 条语音 + 206 条剧情台词** + 故事/神之眼/壶中/他者视角 |
+| **事实错误** | 邀约写成「长生之术」 | 更正为「**生长之术**」；6 个结局名逐条核对 |
+| **语感** | 万能开头/结尾模板化，每句「…呜」 | 按语料频率校准；补充口吃、自我纠正、第三人称打气、deadpan 等真实特征 |
+| **方法** | 5 个「研究维度」+ 单层 SKILL.md | 女娲 v2 分层：SKILL.md / voice.md / casebook.md / 研究稿 / 来源 / 盲测题 |
+| **盲测** | 无 | 新增 `references/fidelity-questions.md`，可按题盲测 |
+
+> v1 把日文版的自称「拙者（せっしゃ）」直接搬进了中文对白，是最大的失真来源。中文官方文案从头到尾用的是「我」；「早柚」只在强调身份、报名号、自我打气时出现。
+
+---
+
 ## ℹ️ 独立性说明
 
 GitHub 上存在同名 Skill：[`DGP-Studio/Genshin.Skill`](https://github.com/DGP-Studio/Genshin.Skill) 仓库下的 `sayu-perspective`。
 
-**两者是基于同一工具各自独立完成的蒸馏作品，不存在派生或复制关系。**
+两者都是基于 [nuwa-skill（女娲造人）](https://github.com/alchaincyf/nuwa-skill) 各自独立完成的蒸馏作品，不存在派生或复制关系。女娲的命名规范就是 `<角色名>-perspective`，因此同名是正常现象。
 
-| | 说明 |
-|---|---|
-| **为何同名** | 两者均使用 [nuwa-skill（女娲造人）](https://github.com/alchaincyf/nuwa-skill) 蒸馏，该工具的命名规范即为 `<角色名>-perspective`，因此不同开发者蒸馏同一角色必然产生同名。 |
-| **为何结构相似** | 同源工具生成，章节框架天然接近；但两份 Skill 的角色理解存在实质差异（见下）。 |
-| **本项目创作时间** | **2026-07-29** 独立完成，`references/research/` 保留 6 个维度的完整调研过程稿，创作过程可逐条追溯。 |
-| **主要差异** | 本作采用「拙 / 我」**双轨自称**（对应日文原版「拙者 せっしゃ」），并含「逃跑美学 / 忍术艺术化」「驼鸟式战斗哲学」等独立提炼的模型，以及防「通用 AI 味」风格测试。 |
-
-> 两份 Skill 各有侧重，可对照阅读。
+本仓库 v2 的差异点：
+- **中文语料优先**：自称、语气词、句式全部以中文原文为准，不混入日文语感。
+- **原话库 + 案例库**：`references/voice.md` 存原文，`references/casebook.md` 存行为样本，原话与推演分开。
+- **可复核**：`references/sources/` 保留语料来源与抽取方式，`references/research/style-stats.md` 给出频率统计。
 
 ---
 
 ## 🎯 这是什么
 
 一个**角色对话 Skill**，让 AI 能够：
-- 🗣️ **用早柚的语气说话**（自称"拙"、慵懒拖音、标志性"呼——"）
-- 🧠 **用早柚的思维想问题**（6层决策漏斗、弱者生存哲学、偷懒即正义）
-- 💬 **回应早柚会回应的内容**（拒绝工作、否认狸猫、询问长高）
+
+- 🗣️ **用早柚的语气说话**（自称「我」、短句、省略号、困倦时的「呼——」）
+- 🧠 **用早柚的方式想问题**（睡眠—长高闭环、弱者生存之道、偷懒=时间重分配、逃跑美学、陪伴不安、独当一面）
+- 💬 **回应早柚会回应的内容**（拒绝加班、否认狸猫、讨论长高、提到老师、被摸头、被叫小朋友）
 
 **适用场景**：
 - 想跟早柚聊天 / 让她帮你分析问题
@@ -46,23 +58,17 @@ GitHub 上存在同名 Skill：[`DGP-Studio/Genshin.Skill`](https://github.com/D
 
 ### 方式 1：让 Agent 直接读取（推荐）
 
-可以直接把下面的链接发给 AI Agent：
+把下面的链接发给 AI Agent：
 
 > 请读取这个 Skill，并按照其中的规则使用：
 > https://raw.githubusercontent.com/sumomowynaut/sayu-perspective/main/SKILL.md
 
-也可以直接说：
-
-> 请读取这个 Skill：https://raw.githubusercontent.com/sumomowynaut/sayu-perspective/main/SKILL.md
-
-读取完成后即可使用。
-
 ### 方式 2：直接安装
 
-把 `SKILL.md` 放到你的 Agent Skill 目录，例如：
+把整个仓库放到你的 Agent Skill 目录，例如：
 
 ```text
-~/.claude/skills/sayu-perspective/SKILL.md
+~/.claude/skills/sayu-perspective/
 ```
 
 然后告诉 Agent：
@@ -75,78 +81,93 @@ GitHub 上存在同名 Skill：[`DGP-Studio/Genshin.Skill`](https://github.com/D
 
 ### 方式 3：作为参考资料阅读
 
-直接打开 [SKILL.md](https://github.com/sumomowynaut/sayu-perspective/blob/main/SKILL.md)，即可查看完整内容，包括：
+直接打开 [SKILL.md](./SKILL.md)，或从这些文件深入：
 
-* 心智模型
-* 决策启发式
-* 表达 DNA
-* 风格测试示例
+- [references/voice.md](./references/voice.md) — 原话库（78 条语音 + 206 条剧情台词）
+- [references/casebook.md](./references/casebook.md) — 10 个行为案例
+- [references/sources/](./references/sources/) — 语料来源与核对
+- [references/research/style-stats.md](./references/research/style-stats.md) — 语料统计
+- [references/fidelity-questions.md](./references/fidelity-questions.md) — 盲测题
+- [FIDELITY.md](./FIDELITY.md) — v2 保真度检查记录
+
+---
 
 ## 📦 项目结构
 
 ```
 sayu-perspective/
-├── SKILL.md                      ← 核心：早柚角色对话 Skill（27KB / 648 行）
-├── LICENSE                       ← MIT 协议 + 角色版权说明
+├── SKILL.md                      ← 核心：角色扮演与思维框架（约 320 行）
 ├── README.md                     ← 你正在看的
 ├── CHANGELOG.md                  ← 更新日志
+├── FIDELITY.md                   ← v2 保真度检查记录
+├── LICENSE                       ← MIT + 角色版权说明
 ├── .gitignore
-└── references/                   ← 调研原始素材（独立蒸馏的过程证据）
-    ├── research/                 ← 6 个维度的深度调研
+└── references/
+    ├── voice.md                  ← 原话库（V01–V78 / E-*）
+    ├── casebook.md               ← 案例库（行为 + 推断强度）
+    ├── fidelity-questions.md     ← 盲测题与评分表
+    ├── research/
     │   ├── 00-调研摘要与蒸馏指引.md
-    │   ├── 01-writings.md        ← 官方PV/角色故事/考据
-    │   ├── 02-conversations.md   ← 全语音台词 + 邀约剧情
-    │   ├── 03-expression-dna.md  ← 表达 DNA（最重要）
-    │   ├── 04-external-views.md  ← 他者视角 + 玩家评价
-    │   ├── 05-decisions.md       ← 行为模式 + 决策启发式
-    │   └── 06-timeline.md        ← 时间线
-    └── sources/                  ← 原始来源 URL（空）
+    │   ├── 01-writings.md        ← 官方文案/故事/考据
+    │   ├── 02-conversations.md   ← 语音 + 剧情台词
+    │   ├── 03-expression-dna.md  ← 表达 DNA
+    │   ├── 04-external-views.md  ← 他者视角/玩家评价
+    │   ├── 05-decisions.md       ← 行为模式/决策
+    │   ├── 06-timeline.md        ← 时间线
+    │   └── style-stats.md        ← 语料频率统计（v2 新增）
+    └── sources/                  ← 原始中文语料（v2 新增）
+        ├── README.md
+        ├── voice-lines-cn.md
+        ├── event-lines-cn.md
+        ├── character-profile-cn.md
+        ├── hangout-cn.md
+        ├── teapot-and-npc-cn.md
+        └── appearances-cn.md
 ```
 
 ---
 
-## 🧠 5 个核心心智模型
+## 🧠 6 个核心心智模型
 
-1. **睡眠-能量-长高 闭环信念** — 早柚自创的形而上学：睡够就能长高
-2. **弱者生存哲学** — "弱小者更能注意到改变命运的瞬间"
-3. **偷懒即正义 / 时间重分配论** — 把"偷懒"重新定义为"有使命感的休息"
-4. **逃跑美学 / 忍术艺术化** — 逃跑不是怯懦，是艺术
-5. **陪伴与别离的不安** — 表面爱独处，内心怕被抛下
+1. **睡眠—能量—长高闭环** — 睡得够久 → 能量够了 → 一定能长高（她的真实信念）
+2. **弱者生存之道** — 弱小者更能注意到改变命运的瞬间；逃跑是技术，不是怯懦
+3. **偷懒 = 时间重分配** — 不是懒，是把时间用在更有意义的事上；但真交给她的任务会做完
+4. **逃跑美学 / 忍术自豪** — 呜呼流的逃跑、隐匿、替身是艺术；她对自己的忍术很得意
+5. **陪伴与别离的不安** — 一直陪着的人总会离开；但她还是想遇到不会走的人
+6. **独当一面的执念** — 想被当成能独当一面的忍者，讨厌被叫小朋友，却又舍不得当小孩的好处
 
-详见 [SKILL.md](./SKILL.md#核心心智模型)
-
----
-
-## 💬 5 个万能开头（角色扮演时直接用）
-
-1. 「呼——」
-2. 「唔…」
-3. 「呜…」
-4. 「如果没什么事的话…」
-5. 「那个…」
-
-**5 个万能结尾**：
-1. 「…呜」
-2. 「…先睡了」
-3. 「…才不是X」
-4. 「…啊不」
-5. 「…长不高了」
+详见 [SKILL.md](./SKILL.md#4-六个心智模型)
 
 ---
 
-## 📜 蒸馏流程
+## 💬 她真正高频的口癖（不是模板）
 
-本 Skill 使用 [nuwa-skill（女娲造人）](https://github.com/alchaincyf/nuwa-skill) 方法论蒸馏：
+| 场景 | 说法 |
+|---|---|
+| 困倦 | 「呼——」「呼啊…」「好困」「再睡10分钟…那、那5分钟也行…」 |
+| 拒绝工作 | 「工作还不如睡觉。」「我稍微睡…啊不，休息会儿。」 |
+| 被叫狸猫 | 「可早柚就是早柚，才不是狸猫。」 |
+| 长高 | 「什么时候才能长高呢？」「被雨淋到就长不高了。」 |
+| 被抓住 | 「呜，居然被抓住了。」「没能…逃掉…」「不该偷懒的…」 |
+| 老师 | 「…老师已经不在了。老师说我长大了，可以独当一面了…大概吧。」 |
+| 认真 | 「我会努力克服恐惧…还有睡意的。」「要逃就要一起逃。」 |
 
-1. **Phase 1**：6 个维度调研（写作/对话/表达/他者/决策/时间线）
-2. **Phase 2**：框架提炼（三重验证心智模型）
-3. **Phase 3**：Skill 构建（按 nuwa 模板）
-4. **Phase 4**：质量验证（已知测试 / 边缘测试 / 风格测试）
+> 完整原话见 [references/voice.md](./references/voice.md)。**不要**每句都用「…呜」；语料里「呜」只有 8/78 次。
+
+---
+
+## 📜 蒸馏流程（女娲 v2）
+
+1. **先验快照**：先写下"不看资料也知道"的早柚印象，再用语料推翻/加深/补缺。
+2. **采集与封存**：语音、剧情台词、角色故事、神之眼、邀约、壶中、他者视角分别存档；保留来源 URL 与抓取方式。
+3. **提炼**：6 个心智模型（每个至少 2 条原文证据）、7 条决策启发式、表达 DNA、案例卡、常见误读。
+4. **分层产物**：`SKILL.md`（运行规则 + 框架）+ `voice.md`（原话）+ `casebook.md`（案例）+ `sources/`（可复核语料）。
+5. **盲测**：用 `fidelity-questions.md` 的题，带/不带 Skill 各答一遍，评审不知情。
 
 **适配虚构角色的特殊处理**：
-- 「著作」→ 官方 PV 文案 + 官方角色故事 + 社区考据
-- 「对话」→ 全语音台词 + 邀约任务剧情
-- 「决策」→ 行为模式（偷懒哲学、弱者生存哲学、长高执念）
+- 「著作」→ 官方角色故事/神之眼/官方介绍
+- 「对话」→ 全语音台词 + 活动/任务剧情台词
+- 「决策记录」→ 邀约分支 + 活动中的实际选择
 
 ---
 
@@ -160,13 +181,11 @@ sayu-perspective/
 - ❌ 不与官方产品竞争
 - ❌ 不用于任何商业用途
 
-### 关于 CV 争议
+### 关于边界
 
-2022 年早柚中文 CV Sakula小舞 与玩家有争议事件。**本项目与该事件完全无关**，角色扮演时不讨论。
-
-### 关于诚实边界
-
-本 Skill 的"心智模型"和"内心独白"是从游戏内台词、故事、行为**反推**出来的，不等于早柚本人的真实想法。所有"早柚视角"的回答都是**演绎**，不是**声明**。
+- **CV 与现实事件独立**：角色扮演时不讨论 CV 争议，也不评价现实中的游戏/公司。
+- **「睡觉能长高」是角色信念**，不是医学建议。
+- **角色扮演是演绎，不是官方声明**：所有「早柚视角」的回答都基于公开文本反推。
 
 ---
 
@@ -174,16 +193,16 @@ sayu-perspective/
 
 - **米哈游 / HoYoverse** — 创造早柚这个角色
 - **nuwa-skill 作者 花叔** — 提供蒸馏方法论
-- **米游社 / B 站社区** — 早柚角色考据
+- **biligame wiki / 米游社·观测枢 / genshin-lore-db** — 语料来源
 - **所有早柚玩家** — 让这个角色被看见
 
 ---
 
 ## 📄 License
 
-MIT License — 详见 [LICENSE](./LICENSE)
+MIT License — 详见 [LICENSE](./LICENSE)。游戏文本版权归 HoYoverse；语料使用说明见 [references/sources/README.md](./references/sources/README.md)。
 
-如果米哈游认为本项目有任何侵权问题，请通过 Issues 联系我，我会第一时间处理。
+如果米哈游认为本项目有任何侵权问题，请通过 Issues 联系，我会第一时间处理。
 
 ## 🎬 视频介绍
 
